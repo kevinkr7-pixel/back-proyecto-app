@@ -1,0 +1,38 @@
+import { AppBaseEntity } from '../../common/entities/app-base.entity';
+import { InstructorSubjectEntity } from '../academic/entities/instructor-subject.entity';
+import { CityEntity } from '../locations/entities/city.entity';
+import { DepartmentEntity } from '../locations/entities/department.entity';
+import { RoleEntity } from '../role/role.entity';
+export declare class UserEntity extends AppBaseEntity {
+    email: string;
+    password: string;
+    previousPassword?: string;
+    loadPreviousPassword(): void;
+    hashPassword(): Promise<void>;
+    firstName: string;
+    lastName: string;
+    documentType: string | null;
+    documentNumber: string | null;
+    birthDate: string | null;
+    gender: string | null;
+    nationality: string | null;
+    maritalStatus: string | null;
+    residenceAddress: string | null;
+    country: string | null;
+    phoneNumber: string | null;
+    occupation: string | null;
+    bloodType: string | null;
+    departmentId: string | null;
+    department: DepartmentEntity | null;
+    cityId: string | null;
+    city: CityEntity | null;
+    isActive: boolean;
+    emailVerified: boolean;
+    emailConfirmationToken: string | null;
+    emailConfirmationSentAt: Date | null;
+    role: RoleEntity;
+    instructorId: string | null;
+    instructor: UserEntity | null;
+    students: UserEntity[];
+    instructorSubjects: InstructorSubjectEntity[];
+}

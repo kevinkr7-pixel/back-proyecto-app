@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Actividad calificada</title>
+  </head>
+  <body style="margin:0;padding:0;background:#f5f8ef;font-family:Arial,sans-serif;color:#1f2e1a;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="padding:24px 12px;">
+      <tr>
+        <td align="center">
+          <table role="presentation" width="600" cellspacing="0" cellpadding="0" style="max-width:600px;background:#ffffff;border:1px solid #d6e6c9;border-radius:16px;overflow:hidden;">
+            <tr>
+              <td style="background:#39a900;padding:22px 24px;color:#ffffff;">
+                <h1 style="margin:0;font-size:22px;line-height:1.2;">Plataforma SENA</h1>
+                <p style="margin:8px 0 0;font-size:14px;opacity:0.95;">
+                  {{#if isUpdated}}Calificación actualizada{{else}}Actividad calificada{{/if}}
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:24px;">
+                <p style="margin:0 0 12px;font-size:16px;"><strong>Hola {{firstName}},</strong></p>
+                <p style="margin:0 0 14px;font-size:15px;line-height:1.5;">
+                  {{#if isUpdated}}
+                    Se actualizó tu calificación para la actividad:
+                  {{else}}
+                    Ya tienes una nueva calificación registrada:
+                  {{/if}}
+                </p>
+                <p style="margin:0 0 10px;font-size:15px;line-height:1.5;">
+                  <strong>{{activityTitle}}</strong>
+                </p>
+                <p style="margin:0 0 8px;font-size:14px;line-height:1.5;">
+                  <strong>Materia:</strong> {{subjectCode}} - {{subjectName}}
+                </p>
+                <p style="margin:0 0 8px;font-size:14px;line-height:1.5;">
+                  <strong>Programa:</strong> {{programCode}} - {{programName}}
+                </p>
+                <p style="margin:0 0 8px;font-size:14px;line-height:1.5;">
+                  <strong>Porcentaje:</strong> {{percentage}}%
+                </p>
+                <p style="margin:0 0 8px;font-size:14px;line-height:1.5;">
+                  <strong>Nota:</strong> {{score}}
+                </p>
+                {{#if observations}}
+                  <p style="margin:0;font-size:14px;line-height:1.5;">
+                    <strong>Observaciones:</strong> {{observations}}
+                  </p>
+                {{/if}}
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:16px 24px;background:#f1f8e7;border-top:1px solid #d6e6c9;font-size:12px;color:#5f7b51;">
+                Ingresa a SISNEDUCACION para consultar el consolidado de tus calificaciones.
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

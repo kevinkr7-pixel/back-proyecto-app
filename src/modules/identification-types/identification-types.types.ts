@@ -1,0 +1,7 @@
+export interface IdentificationTypeResponse {
+  id: string;
+  code: string;
+  name: string;
+  description: string | null;
+  isActive: boolean;
+}
